@@ -55,7 +55,7 @@ CREATE TABLE `login` (
 --
 
 INSERT INTO `login` (`id`, `usu`, `nom`, `pass`, `img`) VALUES
-(1, 'Admin', 'Jorge  Mares', 'Mares1411.', NULL);
+(1, 'Admin', 'Administrador', 'admin123', NULL);
 
 -- --------------------------------------------------------
 

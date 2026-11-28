@@ -41,10 +41,8 @@ Para correr este proyecto en tu entorno local (XAMPP, WAMP, o LAMP):
    - Crea una base de datos llamada `gym`.
    - Importa el archivo estructurado **`gym.sql`** que viene adjunto en la raíz de este proyecto.
 
-3. **Credenciales de Acceso:**
-   Para ingresar al panel de administración una vez levantado el servidor local, utiliza las siguientes credenciales maestras:
-   - **Usuario (Email):** `Admin`
-   - **Contraseña:** `Mares1411.`
+3. **Credenciales de acceso:**
+   El script `gym.sql` crea el usuario administrador `Admin` con la contraseña inicial `admin123`. Cámbiala desde la base de datos en cuanto instales el sistema.
 
 ---
 
